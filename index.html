@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wedding flowers</title>
+<meta name="robots" content="noindex,nofollow,noimageindex">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg fill='%23d98f95'%3E%3Ccircle cx='16' cy='8' r='6'/%3E%3Ccircle cx='24' cy='14' r='6'/%3E%3Ccircle cx='21' cy='23' r='6'/%3E%3Ccircle cx='11' cy='23' r='6'/%3E%3Ccircle cx='8' cy='14' r='6'/%3E%3C/g%3E%3Ccircle cx='16' cy='16' r='5' fill='%23f3cf7a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=b83139c4">
+</head>
+<body>
+<header>
+  <h1>Wedding flowers</h1>
+  <nav aria-label="Pages">
+    <a href="#flowers" id="tab-flowers">Flower guide</a>
+    <a href="#builder" id="tab-builder">Vase builder</a>
+  </nav>
+</header>
+
+<main id="flowers">
+  <div class="intro">
+    <p>Every flower on the farm list for Aug 31 to Sep 5, 2026, the same week of the season as the wedding. Tap a photo to see it larger, or tap the heart to shortlist it.</p>
+    <p>The ranunculus in our inspiration photo bloom in spring, so they aren't on this list. “Like the sample inspo” shows the closest matches in shape and colour.</p>
+  </div>
+  <div class="filters" id="gf"></div>
+  <p class="count" id="gcount" aria-live="polite"></p>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="gempty" hidden>No flowers match. <button type="button" id="gclear">Clear the filters</button></p>
+  <footer>Photos load directly from the growers and shops that took them and belong to them. Tap any flower for its source. Farms photograph in different light, so ask to see a real stem before you order.</footer>
+</main>
+
+<main id="builder" hidden>
+  <aside id="tray" aria-label="Flowers to add">
+    <div class="filters" id="tf"></div>
+    <p class="hint" id="thint">Drag a flower into a vase, or tap it to add it to the selected vase.</p>
+    <div id="titems"></div>
+  </aside>
+  <section id="work">
+    <div class="bar" id="topbar">
+      <button type="button" id="undo" title="Undo (Ctrl or Cmd Z)">Undo</button>
+      <button type="button" id="redo">Redo</button>
+      <span class="sep"></span>
+      <button type="button" id="addvase">Add a vase</button>
+      <label>Cloth <select id="cloth"><option value="linen">Oatmeal linen</option><option value="white">White</option><option value="blush">Blush</option><option value="sage">Sage</option><option value="wood">Bare wood</option></select></label>
+      <span class="sep"></span>
+      <button type="button" id="tableview" class="main">See the long table</button>
+      <button type="button" id="designs">My designs</button>
+    </div>
+    <div id="stage" tabindex="-1"><div id="size"></div><div id="world" class="world"><img id="room" class="bg" alt="A linen-covered table in the sun, set for guests"><div id="shades"></div><div id="vases"></div></div></div>
+    <div class="bar" id="selbar" aria-live="polite"></div>
+    <section id="order"><h2>What this takes</h2><div id="orderbody"></div></section>
+  </section>
+  <div id="long" hidden><div id="longscene"></div><button type="button" id="closelong">Back to the builder</button></div>
+</main>
+
+<dialog id="info" aria-label="Flower details"></dialog>
+<dialog id="saved" aria-label="My designs"></dialog>
+<div id="toast" role="status"></div>
+<noscript>This page needs JavaScript.</noscript>
+<script src="flowers.js?v=b83139c4"></script>
+<script src="app.js?v=b83139c4"></script>
+</body>
+</html>
